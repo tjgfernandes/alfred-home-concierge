@@ -1,0 +1,7 @@
+{
+  "name": "Alfred - Your Intelligent Home Concierge",
+  "description": "An intelligent personal agent system for meal planning, grocery management, and daily task organization designed to bring joy and health to your life.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
